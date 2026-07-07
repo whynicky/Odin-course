@@ -1,0 +1,15 @@
+.header {
+    background-color: blueviolet;
+    height: 60px;
+    display: flex;
+}
+
+.logo{
+    padding: 15px;
+    text-align: left;
+}
+
+.links{
+    text-align: right;
+    flex: 1;
+}
