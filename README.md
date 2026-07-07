@@ -49,7 +49,7 @@ The goal of this repository is to:
 - Practice web development fundamentals
 - Track learning progress
 - Improve problem-solving skills
-- Build a strong foundation before moving to JavaScript and full-stack development
+- Build a strong foundation before moving to JavaScript and full-stack development.
 
 ---
 
