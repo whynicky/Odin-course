@@ -1,0 +1,18 @@
+/* Add CSS Styling */
+.one {
+    background-color: pink;
+    font-family: 'Verdana', 'DejaVu Sans', sans-serif;
+}
+
+#second {
+    color: blue;
+    font-size: 36px;
+}
+.one.cooler-class {
+    font-size: 24px;
+}
+#another {
+    background-color: lightgreen;
+    font-size:24px;
+    font-weight:bold;
+}
