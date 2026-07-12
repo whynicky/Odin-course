@@ -1,0 +1,187 @@
+body {
+    height: 100vh;
+  margin: 0;
+  overflow-y: auto;
+  font-family: "DM Sans", sans-serif;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    max-height: 148px;
+    margin: 20px auto;
+}
+
+ul {
+    display: flex;
+    gap: 27px;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.logo h2 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.learn-more-button {
+    height: 48px;
+    width: 127px;
+    background-color: #485C11;
+    color: white;
+    font-size: 14px;
+    border-radius: 22px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 160px;
+    font-weight: 300;
+}
+
+.green-bg {
+    background-color: #8E9C78;
+    height: 362px;
+    width: 1300px;
+    border-radius: 30px;
+}
+
+.wrapper {
+    position: relative;
+    width: 1300px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.green-bg {
+    position: absolute;
+    bottom: 0;
+}
+
+.wrapper img {
+    position: relative;
+    z-index: 1;
+    bottom: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1300px;
+    height: 235px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin: auto;
+
+}
+
+.companies {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.company-text p{
+    color: darkgray;
+}
+
+.company-logos {
+    display: flex;
+    justify-content: space-between;
+    gap: 140px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.Benefits {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    max-width: 1300px;
+    align-items: left;
+    margin: 60px;
+}
+
+.first-text {
+    color: #485C11;
+    font-size: 8px;
+}
+
+.second-text {
+    color: black;
+    font-size: 60px;
+}
+
+.third-text {
+    color: #6f6f6f;
+    font-size: 15px;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: black;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.card-one {
+    height: 250px;
+    width: 285px;
+    display: flex;
+    flex-direction: column;
+    
+    padding-bottom: 40px;
+    padding-top: 40px;
+    gap: 20px;
+}
+
+.icon {
+    height: 24px;
+    width: 24px;
+}
+
+.card-main-text {
+    color: #6f6f6f;
+    font-size: 15px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 120px;
+    
+}
+
+.hero-image img {
+    width: 1350px;
+}
