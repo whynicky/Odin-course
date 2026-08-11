@@ -221,7 +221,7 @@ button {
 
 .card-three {
     display: flex;
-    justify-content: ;
+    
     height: 300px;
     width: 700px;
     background-color: #2e2824;
@@ -426,4 +426,52 @@ button {
 .weather-degree img {
     height: 20px;
     width: 20px;
+}
+
+
+.airpods {
+    height: 300px;
+    width: 700px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 45px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    gap: 0px;
+    
+}
+
+.airpods img {
+    padding-top: 170px;
+}
+
+.airpods-first {
+    font-size: 56px;
+
+    background: linear-gradient(
+        90deg,
+        #f0efef 0%,
+        #000000 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.airpods-second {
+    font-size: 56px;
+    font-weight: 500;
+
+    background: linear-gradient(
+        90deg,
+        #007AFF,
+        #5856D6,
+        #AF52DE
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
