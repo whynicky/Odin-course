@@ -1,0 +1,429 @@
+body {
+    margin: 30px;
+    min-height: 100vh;
+    display: flex;
+    gap: 50px;
+
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+
+    background: rgb(210, 210, 210);
+
+    box-sizing: border-box;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.card-one {
+    width: 400px;
+    height: 670px;
+
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: white;
+
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card-img img {
+    width: 400px;
+    height: 270px;
+
+    border-radius: 30px;
+
+    object-fit: cover;
+
+    margin-bottom: 10px;
+}
+
+.card-text {
+    display: flex;
+    justify-content: space-between;
+
+    width: 100%;
+
+    gap: 40px;
+}
+
+.right-text img {
+    width: 100px;
+    height: 100px;
+}
+
+.left-text {
+    color: gray;
+    font-size: 12px;
+}
+
+.main-text {
+    color: black;
+    font-size: 14px;
+}
+
+.line {
+    width: 250px;
+    height: 1px;
+
+    border: none;
+
+    background: rgb(200, 200, 200);
+}
+
+.secondary-text {
+    color: gray;
+    font-size: 15px;
+}
+
+.card-button {
+    margin-top: auto;
+}
+
+button {
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 28px;
+}
+
+/*card two*/
+
+
+.card-two {
+    position: relative;
+
+    width: 400px;
+    height: 400px;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+}
+
+.card-two img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+
+
+.card-bottom {
+    position: absolute;
+
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+
+    padding: 18px;
+
+    border-radius: 30px;
+
+    background: rgba(210, 210, 210, 0.1);
+
+    backdrop-filter: blur(35px);
+    -webkit-backdrop-filter: blur(35px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 0.4);
+
+    overflow: hidden;
+}
+
+.card-bottom::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.03)
+    );
+
+    pointer-events: none;
+}
+
+/* ---------- CONTENT ---------- */
+
+.card-text-one {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.first,
+.second {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.second {
+    padding: 10px 18px;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.text-one,
+.text-two,
+.text-three {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    
+
+    gap: 5px;
+}
+
+.text-one p,
+.text-two p,
+.text-three p {
+    margin: 0;
+}
+
+.text-one p:last-child,
+.text-two p:last-child,
+.text-three p:last-child {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+
+.card-three {
+    display: flex;
+    justify-content: ;
+    height: 300px;
+    width: 700px;
+    background-color: #2e2824;
+    padding: 15px;
+    border-radius: 45px;
+    gap: 30px;
+}
+
+.card-three-img img {
+    height: 100%;
+    width: 300px;
+    border-radius: 30px;
+}
+
+.card-three-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+}
+
+.card-three-text p {
+    margin: 0;
+}
+
+.first-text p {
+    color: #97928f;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.second-text p {
+    color: #cdcac9;
+    font-size: 38px;
+    margin-bottom: 20px;
+    max-width: 550px;
+    
+}
+
+.third-text {
+    font-size: 14px;
+    color: #97928f;
+}
+
+.card-four {
+    height: 350px;
+    width: 300px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cards-behind {
+    display: flex;
+    gap: 30px;
+}
+
+
+.card-four img {
+    height: 100%;
+    width: 100%;
+    border-radius: 40px;
+
+    object-fit: cover;
+    
+}
+
+.card-four-text {
+    background-color: white;
+    width: 250px;
+    height: 50px;
+    position: absolute;
+    overflow: hidden;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 70px;   
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+.icon-text img {
+    height: 40px;
+    width: 40px;
+    padding: 5px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: #DCEEFF;
+}
+
+.icon-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.text-four {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+   
+}
+
+.text-four p{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+ .text-four .second-four {
+    font-size: 14px;
+    font-weight: 400;
+    color: #97928f;
+}
+
+.arrow img {
+    height: 20px;
+    width: 20px;
+    padding: 10px;
+    object-fit: contain;
+}
+
+.arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather {
+    height: 300px;
+    width: 300px;
+    background:linear-gradient(
+        to bottom,
+        #2F69A8 0%,
+        #4D82B8 45%,
+        #AFC5D9 100%
+    ) ;
+
+    border-radius: 50px;
+
+    padding: 30px;
+    
+}
+
+.card-bottom-together {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.city-line {
+    display: flex;
+    align-items: center;
+}
+
+.city-line p {
+    font-size: 40px;
+    color: white;
+    
+}
+
+.city-line img {
+    height: 20px;
+    width: 20px;
+}
+
+
+.weather p {
+    margin: 0;
+}
+
+.temperature {
+    font-size: 80px;
+    color: white;
+    font-weight: 200;
+}
+
+.sun img {
+    height: 30px;
+    width: 30px;
+    margin-top: 20px;
+}
+
+.weather-text {
+    font-size: 25px;
+    color: white;
+}
+
+.weather-degree {
+    display: flex;
+    margin-top: 10px;
+    color: white;
+    gap: 4px;
+}
+
+.weather-degree img {
+    height: 20px;
+    width: 20px;
+}

@@ -1,0 +1,171 @@
+body {
+    height: 100vh;
+  margin: 0;
+  overflow-y: auto;
+  font-family: "DM Sans", sans-serif;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 180px;
+    
+}
+
+.header-links, ul {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+.header-links li {
+    list-style: none;
+}
+
+.logo {
+    color: white;
+}
+
+.header-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.sign-up  {
+    width: 110px;
+    height: 56px;
+    border-radius: 16px;
+    background-color: #ff7757;
+    font-size: 16px;
+    color: white;
+    border: none;
+}
+
+.login {
+    background: transparent;
+    width: 110px;
+    height: 56px;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 16px;
+    
+}
+
+.login:hover {
+    background-color: #ff7757;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url(/landing\ page\ two/img/header-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 250px 180px;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+}
+
+.hero-content p {
+    font-size: 24px;
+}
+
+.hero-main-text {
+    color: white;
+}
+
+.hero-dots {
+    color: white;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.main-dot  {
+    color: #ff7757;
+    font-weight: 900;
+    font-size: 16px;
+}
+
+.destinations {
+    padding: 140px 180px;
+}
+
+.destinations-main-text h2 {
+    font-size: 48px;
+    font-weight: 300;
+}
+
+.destinations-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.destinations-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.left-button, .right-button {
+    width: 66px;
+    height: 60px;
+    color: white;
+    font-size: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+.left-button {
+    background-color: #172432;
+}
+
+.right-button {
+    background-color: #ff7757;
+}
+
+.content-text {
+    color: #b7b7b5;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.cards {
+    display: flex;
+    gap: 32px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+    margin-top: 100px;
+}
+
+.cards::-webkit-scrollbar {
+    display: none;
+}
+
+.card-one {
+    flex: 0 0 380px;
+}
+
+.card-one img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
