@@ -1,5 +1,13 @@
+@font-face {
+    font-family: "Apple Garamond";
+    src: url("./fonts/AppleGaramond.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
-    margin: 30px;
+    margin: 70px;
     min-height: 100vh;
     display: flex;
     gap: 50px;
@@ -9,6 +17,8 @@ body {
     background: rgb(210, 210, 210);
 
     box-sizing: border-box;
+    gap: 120px;
+
 }
 
 .main {
@@ -19,7 +29,7 @@ body {
 
 .card-one {
     width: 400px;
-    height: 670px;
+    height: 700px;
 
     padding: 15px;
 
@@ -96,6 +106,9 @@ button {
     cursor: pointer;
 
     font-size: 28px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    bottom: 100px;
 }
 
 /*card two*/
@@ -369,6 +382,7 @@ button {
 
     padding: 30px;
     
+    margin-top: 10px;
 }
 
 .card-bottom-together {
@@ -441,6 +455,7 @@ button {
     align-items: center;
     font-weight: 500;
     gap: 0px;
+    margin-left: -100px;
     
 }
 
@@ -476,3 +491,61 @@ button {
     -webkit-text-fill-color: transparent;
 }
 
+.computer {
+    height: 330px;
+    width: 730px;
+    padding: 25px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    margin-left: -20px;
+}
+
+.comp-logo img {
+    height: 175px;
+    width: 175px;
+}
+
+.comp-text {
+    font-size: 68px;
+    font-family: "Apple Garamond", serif;
+    font-weight: 400;
+    line-height: 1;
+    transform: translateX(-5px);
+}
+
+.comp-text p {
+    margin: 0;
+}
+
+.computer-two {
+    height: 450px;
+    width: 450px;
+    background-color: white;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.apple-logo img {
+    height: 290px;
+    width: 290px;
+}
+
+.comp-text-two {
+    font-size: 40px;
+    font-family: "Apple Garamond", serif;
+    font-weight: 400;
+    line-height: 1;   
+}
+
+.comp-text-two p {
+    margin: 0;
+}
