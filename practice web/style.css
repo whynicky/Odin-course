@@ -549,3 +549,65 @@ button {
 .comp-text-two p {
     margin: 0;
 }
+
+.music-card {
+    height: 310px;
+    width: 570px;
+    background-color: #7D7D7D;
+    border-radius: 35px;
+    padding: 10px;
+}
+
+.first-row  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.music-one {
+    background-color: #8A8A8A;
+    height: 150px;
+    width: 290px;
+    border-radius: 27px;
+} 
+
+.music-two {
+    background-color: #8A8A8A;
+    height: 150px;
+    width: 290px;
+    border-radius: 27px;
+}
+.second-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    gap: 10px;
+}
+
+.music-three {
+    background-color: #8A8A8A;
+    height: 150px;
+    width: 290px;
+    border-radius: 27px;
+}
+.music-four {
+    background-color: #8A8A8A;
+    height: 150px;
+    width: 290px;
+    border-radius: 27px;
+}
+
+.row-1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.row-1 img {
+    height: 40px;
+    width: 40px;
+}
+.row-1 p {
+    color: white;
+}
