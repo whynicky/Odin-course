@@ -100,7 +100,41 @@
         const newResult = '' || false || null || undefined || 0 || 'Привет' || 'Пока'
         console.log(newResult) // Выбирается первое значение true, если все false то выбирается последнее значение.
 
+        // Оператор И
+        true && true // true 
+        true && false // false 
+        false && true // false
+        false && false // false
         
+        const moneyInWallet = 5
+        const iceCreamPrice = 2
+        const isStoreOpen = true 
+        if (iceCreamPrice < moneyInWallet && isStoreOpen) {
+            console.log("Вот ваше мороженое!")
+        } else {
+            console.log("Магазин закрыт :(")
+        }
+
+        const result2 = "Привет" && true && 5 && null && 10
+        console.log(result2) // Так же как и в операторе ИЛИ только с false.
+         
+        // Оператор НЕ 
+        const name2 = "Максим";
+        const age2 = 19;
+        const hasMuchMoney = false;
+        const hasGoodJob = false;
+        const hasMotivation = true;
+        const hasFreeTime = true;
+        if (name2 !== "Максим") {
+            console.log("Вы не Максим, позовите Максима!")
+        } else if (age2 <= 16) {
+            console.log("Еще рано думать о взрослой жизни")
+        } else if (!hasMuchMoney || !hasGoodJob || hasMotivation && hasFreeTime) {
+            console.log("Пора учить Frontend")
+        } else {
+            console.log("Ты либо безумно богат, что можешь не работать до конца жизни, либо у тебя хорошая работа, либо тебе все это не нужно.")
+        }
+
     </script>
 </body>
 </html>
