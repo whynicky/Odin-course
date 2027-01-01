@@ -132,7 +132,67 @@
         } else if (!hasMuchMoney || !hasGoodJob || hasMotivation && hasFreeTime) {
             console.log("Пора учить Frontend")
         } else {
-            console.log("Ты либо безумно богат, что можешь не работать до конца жизни, либо у тебя хорошая работа, либо тебе все это не нужно.")
+            console.log(`Ты либо безумно богат, 
+             что можешь не работать до конца жизни,
+             либо у тебя хорошая работа, 
+             либо тебе все это не нужно.`)
+        }
+
+        // Функции alert, prompt, confirm
+        alert('Привет')
+
+        const userAge = prompt("Сколько тебе лет");
+        console.log(`Возраст ${userAge}`)
+
+        const isReady = confirm("Ты готов?");
+        if (isReady) {
+            console.log("Начинаем!")
+        } else {
+            console.log("Ладно, подождем...")
+        }
+        //Switch
+        const userAge2 = +prompt("Сколько тебе лет?");
+        switch (userAge2) {
+            case 0: {
+                console.log("Такого возраста не бывает!")
+                break
+            }
+            case 18: {
+                console.log("Покажи паспорт")
+                break
+            }
+            case 1000: {
+                console.log("Балабол")
+                break
+            }
+            default: {
+                console.log(`Твой возраст ${userAge2}`)
+            }
+        }
+
+        //Switch с диапазоном
+
+        const age1 = +prompt("Сколько тебе лет?");
+        switch (true) {
+            case age1 < 1: {
+                console.log("Такого возраста не бывает!")
+                break
+            }
+            case age1 === 18: {
+                console.log("Не верю, покажи паспорт")
+                break
+            }
+            case age1 > 0 && age1 < 125: {
+                console.log(`Твой возраст ${age1}`)
+                break
+            }
+            case age1 > 125: {
+                console.log("Балабол")
+                break
+            }
+            default: {
+                console.log("Возраст введен некоректно")
+            }
         }
 
     </script>
