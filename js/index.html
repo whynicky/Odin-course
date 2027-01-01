@@ -69,10 +69,38 @@
        if(year === 2027) {
         console.log("Ура")
         console.log("Пора учить JS")
+       } else if (year === 2999) {
+        console.log("Слишком поздно") 
        } else {
         console.log("Неизвестный год :/")
        }
 
+       //Тернарный оператор
+        const thisYear = 2027
+        const newMessage = year === 2027 ? "Начинаю учиться" : "Неизвестный год";
+        console.log(newMessage)
+
+        const Message2  = year === 2027 ? "Начинаю учиться" : year === 2999 ? "Слишком поздно" : "Неизвестный год"
+        console.log(Message2)
+
+        // Оператор ИЛИ
+        false || false // false
+        true || false // true 
+        false || true // true 
+        true || true // true 
+
+        const newAge = 19;
+        const isPrime = true;
+        if (age === 19 || isPrime) {
+            console.log("It's your prime time!")
+        } else {
+            console.log("You are nor in your prime :/")
+        }
+
+        const newResult = '' || false || null || undefined || 0 || 'Привет' || 'Пока'
+        console.log(newResult) // Выбирается первое значение true, если все false то выбирается последнее значение.
+
+        
     </script>
 </body>
 </html>
