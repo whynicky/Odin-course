@@ -221,6 +221,29 @@
             console.log(i)
         }
 
+        //Функции в js
+
+        function logHello() {
+            console.log("Привет")
+        }
+
+        logHello()
+
+        //Область видимости
+        {
+            const number = 1
+            console.log(number)
+            {
+                const number = 2
+                console.log(number)
+                {
+                    const number = 3;
+                    console.log(number)
+                }
+            }
+        }
+        console.log(number)
+
     </script>
 </body>
 </html>
